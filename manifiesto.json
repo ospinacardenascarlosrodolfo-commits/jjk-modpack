@@ -1,8 +1,8 @@
 {
  "formato": 1,
- "version": "e911fbb5318b",
+ "version": "459459958c7d",
  "nombre": "Jujutsu Kaisen: Cursed Fate",
- "generado": "2026-12-09T22:28:59+00:00",
+ "generado": "2026-12-09T22:31:41+00:00",
  "grupos": {
   "mods": [
    {
@@ -175,8 +175,8 @@
    },
    {
     "ruta": "jjkcfpatch-1.20.1-1.0.0.jar",
-    "sha256": "995fc8d9c1533fa74b25a563e848e6842027a737a5a692af770676738c025a70",
-    "bytes": 31280366,
+    "sha256": "a2afe79e7e1d40f27527b6fa03eed85ae15208374319379018efc7ec370d4248",
+    "bytes": 31281180,
     "url": "https://github.com/ospinacardenascarlosrodolfo-commits/jjk-modpack/releases/download/archivos/mods__jjkcfpatch-1.20.1-1.0.0.jar",
     "modId": "jjkcfpatch"
    },
@@ -458,8 +458,8 @@
  "descargas": [
   {
    "ruta": "JujutsuLauncher.apk",
-   "sha256": "bfedfa06b2c645c4871a2aabdb0765d1b558204985a17aab500fb2cde44c9e08",
-   "bytes": 215965694,
+   "sha256": "e137642dad5be153edb6175d02a1250e69859eb860e45a052ff9de3b9ceeb767",
+   "bytes": 215966610,
    "url": "https://github.com/ospinacardenascarlosrodolfo-commits/jjk-modpack/releases/download/archivos/descargas__JujutsuLauncher.apk"
   }
  ]
