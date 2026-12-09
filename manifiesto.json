@@ -1,8 +1,9 @@
 {
  "formato": 1,
- "version": "459459958c7d",
+ "version": "5cf4b65d7929",
  "nombre": "Jujutsu Kaisen: Cursed Fate",
- "generado": "2026-12-09T22:31:41+00:00",
+ "generado": "2026-12-09T23:02:31+00:00",
+ "servidor": "lr-martial.tun.ply.gg",
  "grupos": {
   "mods": [
    {
@@ -452,10 +453,35 @@
    }
   ],
   "juego": [],
-  "juego_pc": [],
+  "juego_pc": [
+   {
+    "ruta": "shaderpacks/ComplementaryUnbound_r5.9.3.zip",
+    "sha256": "98ac741dee294d2a3c82d153349148c3bb7fb688c30eb3b49c3b9ac37e968c5a",
+    "bytes": 553400,
+    "url": "https://cdn.modrinth.com/data/R6NEzAwj/versions/B1kyfoUZ/ComplementaryUnbound_r5.9.3.zip"
+   },
+   {
+    "ruta": "shaderpacks/ComplementaryUnbound_r5.9.3.zip.txt",
+    "sha256": "fba047ac35957a82699a43d2424b67c1fc8b8722997efe376d36253a5c90d840",
+    "bytes": 53,
+    "url": "https://github.com/ospinacardenascarlosrodolfo-commits/jjk-modpack/releases/download/archivos/juego_pc__shaderpacks__ComplementaryUnbound_r5.9.3.zip.txt"
+   },
+   {
+    "ruta": "shaderpacks/EclipseShaders.zip",
+    "sha256": "de2326c6ba11f592cc50c925dee3b021950725a10b66797865aa2dc5c856d2c5",
+    "bytes": 153587,
+    "url": "https://cdn.modrinth.com/data/s8ZCVd1a/versions/3lt2DwGh/EclipseShaders.zip"
+   }
+  ],
   "juego_celular": []
  },
  "descargas": [
+  {
+   "ruta": "JJK_base_pc.zip",
+   "sha256": "393035a54c264e36407ed4c44bed77efac26d29c2d0f7511044ee8ffa4cb94ad",
+   "bytes": 126864,
+   "url": "https://github.com/ospinacardenascarlosrodolfo-commits/jjk-modpack/releases/download/archivos/descargas__JJK_base_pc.zip"
+  },
   {
    "ruta": "JujutsuLauncher.apk",
    "sha256": "e137642dad5be153edb6175d02a1250e69859eb860e45a052ff9de3b9ceeb767",
