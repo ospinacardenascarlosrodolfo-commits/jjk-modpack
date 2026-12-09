@@ -2,7 +2,7 @@
  "formato": 1,
  "version": "5cf4b65d7929",
  "nombre": "Jujutsu Kaisen: Cursed Fate",
- "generado": "2026-12-09T23:02:31+00:00",
+ "generado": "2026-12-09T23:38:12+00:00",
  "servidor": "lr-martial.tun.ply.gg",
  "grupos": {
   "mods": [
@@ -476,6 +476,12 @@
   "juego_celular": []
  },
  "descargas": [
+  {
+   "ruta": "JJK_Instalador_PC.exe",
+   "sha256": "128c607e5029972ea3cd26ac785cbd9c54a5d7c09ee12ecc29158d1c4b8b48b8",
+   "bytes": 303616,
+   "url": "https://github.com/ospinacardenascarlosrodolfo-commits/jjk-modpack/releases/download/archivos/descargas__JJK_Instalador_PC.exe"
+  },
   {
    "ruta": "JJK_base_pc.zip",
    "sha256": "393035a54c264e36407ed4c44bed77efac26d29c2d0f7511044ee8ffa4cb94ad",
