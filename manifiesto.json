@@ -1,0 +1,466 @@
+{
+ "formato": 1,
+ "version": "e911fbb5318b",
+ "nombre": "Jujutsu Kaisen: Cursed Fate",
+ "generado": "2026-12-09T22:28:59+00:00",
+ "grupos": {
+  "mods": [
+   {
+    "ruta": "ApothicAttributes-1.20.1-1.3.7.jar",
+    "sha256": "68487b11c0d4e2f67a85f2b04bf65e99ac15294f2923f4391f83e9542293187a",
+    "bytes": 227511,
+    "url": "https://cdn.modrinth.com/data/DGaH8Rh0/versions/fwL9CWGd/ApothicAttributes-1.20.1-1.3.7.jar",
+    "modId": "attributeslib"
+   },
+   {
+    "ruta": "Clumps-forge-1.20.1-12.0.0.4.jar",
+    "sha256": "8af01712c0dc32cebaff31795ca6d223fddff2ea9b1f5efbd9c3a586a0dacbc0",
+    "bytes": 20300,
+    "url": "https://cdn.modrinth.com/data/Wnxd13zP/versions/nAHGB5ls/Clumps-forge-1.20.1-12.0.0.4.jar",
+    "modId": "clumps"
+   },
+   {
+    "ruta": "EnigmaticLegacy-2.30.1.jar",
+    "sha256": "cf8488350ccb03fdc5e1f3508a30137234b6dc85ea258b9ee37ceaa485f34024",
+    "bytes": 7276807,
+    "url": "https://cdn.modrinth.com/data/IpUWAlqM/versions/yUuDfmnk/EnigmaticLegacy-2.30.1.jar",
+    "modId": "enigmaticlegacy"
+   },
+   {
+    "ruta": "Jade-1.20.1-Forge-11.13.3.jar",
+    "sha256": "a632c77975e5aedff6322b0072f8b0db3f5d4bf914df6bdcc87d1aea4d5f55f4",
+    "bytes": 553487,
+    "url": "https://cdn.modrinth.com/data/nvQzSEkH/versions/xJQHCmWJ/Jade-1.20.1-Forge-11.13.3.jar",
+    "modId": "jade"
+   },
+   {
+    "ruta": "L_Enders_Cataclysm-3.31.jar",
+    "sha256": "c29dcf940168208517b72f2d9965828b106a6b94cbea55d5001558c69a27b362",
+    "bytes": 73916104,
+    "url": "https://cdn.modrinth.com/data/46KJle7n/versions/C3H0azzB/L_Enders_Cataclysm-3.31.jar",
+    "modId": "cataclysm"
+   },
+   {
+    "ruta": "OctoLib-FORGE-0.5.0.2+1.20.1.jar",
+    "sha256": "ba29d707cb19c718f39a035218bab3f72046f734943a9be5d30efff82345b259",
+    "bytes": 425388,
+    "url": "https://cdn.modrinth.com/data/RH2KUdKJ/versions/DIrIERJm/OctoLib-FORGE-0.5.0.2%2B1.20.1.jar",
+    "modId": "octolib"
+   },
+   {
+    "ruta": "Patchouli-1.20.1-85-FORGE.jar",
+    "sha256": "05f7b5d52f6b8f0fd7f8b4822fa07a192d1394d83a264309c9d221d6d4fd21c5",
+    "bytes": 642732,
+    "url": "https://cdn.modrinth.com/data/nU0bVIaL/versions/94dtOLgZ/Patchouli-1.20.1-85-FORGE.jar",
+    "modId": "patchouli"
+   },
+   {
+    "ruta": "Placebo-1.20.1-8.6.3.jar",
+    "sha256": "1cdf906cfbcbb5e5be2ef1bb721f79a24b01bd2ac559c8cdbfb7693f62421571",
+    "bytes": 282474,
+    "url": "https://cdn.modrinth.com/data/tCkE8p2N/versions/6SkuAGoz/Placebo-1.20.1-8.6.3.jar",
+    "modId": "placebo"
+   },
+   {
+    "ruta": "Terralith_1.20.x_v2.5.4.jar",
+    "sha256": "8f65f309d8f2723754bf4b60c7b5763d3ab6ed04b01c172109ba6564e981b95f",
+    "bytes": 3156901,
+    "url": "https://cdn.modrinth.com/data/8oi3bsk5/versions/WeYhEb5d/Terralith_1.20.x_v2.5.4.jar",
+    "modId": "terralith"
+   },
+   {
+    "ruta": "architectury-9.2.14-forge.jar",
+    "sha256": "218b471d0b8a1f6cda14cfc1beb9eeb0df54304500acc6c5613d9b88ec65d9af",
+    "bytes": 580602,
+    "url": "https://cdn.modrinth.com/data/lhGA9TYQ/versions/1MKTLiiG/architectury-9.2.14-forge.jar",
+    "modId": "architectury"
+   },
+   {
+    "ruta": "artifacts-forge-9.5.20.jar",
+    "sha256": "d9e5413bab156b00896c780272ff00bc5dbdc7b3c8fb3ebc70696272b300afe4",
+    "bytes": 850972,
+    "url": "https://cdn.modrinth.com/data/P0Mu4wcQ/versions/wvGxoBog/artifacts-forge-9.5.20.jar",
+    "modId": "artifacts"
+   },
+   {
+    "ruta": "balm-forge-1.20.1-7.3.44.jar",
+    "sha256": "c9dc421214fa3eccdcd5ad4d8974a422acef09396f5ee0f6250ae44cf5902810",
+    "bytes": 561741,
+    "url": "https://cdn.modrinth.com/data/MBAkmtvl/versions/dDN38ae7/balm-forge-1.20.1-7.3.44.jar",
+    "modId": "balm"
+   },
+   {
+    "ruta": "caelus-forge-3.2.0+1.20.1.jar",
+    "sha256": "43cabe35f0618c0bd01af02e7568ca6f15fd32bb6a90d04c9898bb01e8dc1e81",
+    "bytes": 40125,
+    "url": "https://cdn.modrinth.com/data/40FYwb4z/versions/mRry0DgY/caelus-forge-3.2.0%2B1.20.1.jar",
+    "modId": "caelus"
+   },
+   {
+    "ruta": "canary-mc1.20.1-0.3.3.jar",
+    "sha256": "51f6d78dd6c7874657e5757fd2f5d780aa3cd415052ad071077b8894c6430942",
+    "bytes": 594191,
+    "url": "https://cdn.modrinth.com/data/qa2H4BS9/versions/lauzXB0n/canary-mc1.20.1-0.3.3.jar",
+    "modId": "canary"
+   },
+   {
+    "ruta": "citadel-2.6.3-1.20.1.jar",
+    "sha256": "56c7ab87348a5292583aac787b6cf11b5193e77f02af1d17ea75a96f8640b3ce",
+    "bytes": 3185275,
+    "url": "https://cdn.modrinth.com/data/jJfV67b1/versions/lTAAe4sZ/citadel-2.6.3-1.20.1.jar",
+    "modId": "citadel"
+   },
+   {
+    "ruta": "cloth-config-11.1.136-forge.jar",
+    "sha256": "1e895e85cf5b1e1905ef3178ec155c8badfe22a1577b92c09143a5aa1f4ce0f2",
+    "bytes": 1181413,
+    "url": "https://cdn.modrinth.com/data/9s6osm5g/versions/t8TXrZvZ/cloth-config-11.1.136-forge.jar",
+    "modId": "cloth_config"
+   },
+   {
+    "ruta": "craftingtweaks-forge-1.20.1-18.2.9.jar",
+    "sha256": "2f5e753a9b528015fbaabdc3d04c5ca768831033f05fba67e2ab1db166a955a8",
+    "bytes": 230696,
+    "url": "https://cdn.modrinth.com/data/DMu0oBKf/versions/KOqT9kSZ/craftingtweaks-forge-1.20.1-18.2.9.jar",
+    "modId": "craftingtweaks"
+   },
+   {
+    "ruta": "curios-forge-5.14.1+1.20.1.jar",
+    "sha256": "1e817919a35b37cf30524aaec73f0ca5130452f23f168f844854df282eb8e51f",
+    "bytes": 398066,
+    "url": "https://cdn.modrinth.com/data/vvuO3ImH/versions/IPQlZkz1/curios-forge-5.14.1%2B1.20.1.jar",
+    "modId": "curios"
+   },
+   {
+    "ruta": "cursedfate-1.0.39.jar",
+    "sha256": "21d7fba264f1be6ed8edfa174156d070fa05138686b83026fb5110ebffd057f7",
+    "bytes": 36085010,
+    "url": "https://cdn.modrinth.com/data/qlYgxL0E/versions/inwhvlLh/cursedfate-1.0.39.jar",
+    "modId": "cursedfate"
+   },
+   {
+    "ruta": "embeddium-0.3.31+mc1.20.1.jar",
+    "sha256": "eed3d1325f2acc2fd4e69bb495e5ccb91d962126ac5330f0582ebc2a3daf47fb",
+    "bytes": 1320675,
+    "url": "https://cdn.modrinth.com/data/sk9rgfiA/versions/UTbfe5d1/embeddium-0.3.31%2Bmc1.20.1.jar",
+    "modId": "embeddium"
+   },
+   {
+    "ruta": "ferritecore-6.0.1-forge.jar",
+    "sha256": "9c2c9396a49e796d88497758caa4637d2bcbb433c318e2dd9cebcffbaf0f6c54",
+    "bytes": 123034,
+    "url": "https://cdn.modrinth.com/data/uXXizFIs/versions/DG5Fn9Sz/ferritecore-6.0.1-forge.jar",
+    "modId": "ferritecore"
+   },
+   {
+    "ruta": "geckolib-forge-1.20.1-4.8.4.jar",
+    "sha256": "c04abba4fd354dd8c0e8a732f1f05f4dca893d2e1d962b2ab128bbd411478747",
+    "bytes": 1038209,
+    "url": "https://github.com/ospinacardenascarlosrodolfo-commits/jjk-modpack/releases/download/archivos/mods__geckolib-forge-1.20.1-4.8.4.jar",
+    "modId": "geckolib"
+   },
+   {
+    "ruta": "inventorysorter-1.20.1-23.1.9.jar",
+    "sha256": "c49bc29241c0e501355cf1227c86d8d58e5c1ef25654b11f5115aa42a68d507c",
+    "bytes": 55856,
+    "url": "https://cdn.modrinth.com/data/5mTUz0VW/versions/ItiqYtL3/inventorysorter-1.20.1-23.1.9.jar",
+    "modId": "inventorysorter"
+   },
+   {
+    "ruta": "jei-1.20.1-forge-15.75.0.244.jar",
+    "sha256": "55bcbee33cae77741b98f5a62a9e2085bf12a76565f0b4d035cab635fd01445c",
+    "bytes": 6629966,
+    "url": "https://cdn.modrinth.com/data/u6dRKJwZ/versions/8v3RFqan/jei-1.20.1-forge-15.75.0.244.jar",
+    "modId": "jei"
+   },
+   {
+    "ruta": "jjkcfpatch-1.20.1-1.0.0.jar",
+    "sha256": "995fc8d9c1533fa74b25a563e848e6842027a737a5a692af770676738c025a70",
+    "bytes": 31280366,
+    "url": "https://github.com/ospinacardenascarlosrodolfo-commits/jjk-modpack/releases/download/archivos/mods__jjkcfpatch-1.20.1-1.0.0.jar",
+    "modId": "jjkcfpatch"
+   },
+   {
+    "ruta": "journeymap-forge-1.20.1-6.0.8.jar",
+    "sha256": "8339f7215bfb7de44f90cac02dafdbb65d0cf2e0cc024638e1db1afcdfa591bd",
+    "bytes": 4360299,
+    "url": "https://cdn.modrinth.com/data/lfHFW1mp/versions/ScfRaRCZ/journeymap-forge-1.20.1-6.0.8.jar",
+    "modId": "journeymap"
+   },
+   {
+    "ruta": "kleiders_custom_renderer-7.4.1-forge-1.20.1.jar",
+    "sha256": "9e7bf7f20560120ec6de86f76ca88bb2f1c6ad22e98980bce119599f1e0c809e",
+    "bytes": 47876,
+    "url": "https://cdn.modrinth.com/data/oaG6aa1j/versions/u7GegV7U/kleiders_custom_renderer-7.4.1-forge-1.20.1.jar",
+    "modId": "kleiders_custom_renderer"
+   },
+   {
+    "ruta": "l2complements-2.6.1.jar",
+    "sha256": "7c216c3fcfd42875b79e89225374dc82a4caecea6de798f727ca22a6cd7889c4",
+    "bytes": 1211184,
+    "url": "https://cdn.modrinth.com/data/oPrh2Lz3/versions/TvdiYrC4/l2complements-2.6.1.jar",
+    "modId": "l2complements"
+   },
+   {
+    "ruta": "l2library-2.5.7.jar",
+    "sha256": "232015f88bc3913139bb8de8de80c8128fe6a6807ae861ff8ea3dc30bccb4768",
+    "bytes": 980795,
+    "url": "https://cdn.modrinth.com/data/4Vh3BQ3F/versions/sQK4WsgJ/l2library-2.5.7.jar",
+    "modId": "l2library"
+   },
+   {
+    "ruta": "lionfishapi-3.0.jar",
+    "sha256": "d2fdaf7e9bc53fde7da4a86ab17018a3ed6c16fc2d46de5054e5a83e2bef7871",
+    "bytes": 101931,
+    "url": "https://cdn.modrinth.com/data/FoVacERa/versions/CPftDBcY/lionfishapi-3.0.jar",
+    "modId": "lionfishapi"
+   },
+   {
+    "ruta": "lootr-forge-1.20-0.7.35.94.jar",
+    "sha256": "01200ee5889e6bcc3c5fa8f32b7b49a4bd58e653699eeb655c6f2dd314e3ce51",
+    "bytes": 463485,
+    "url": "https://cdn.modrinth.com/data/EltpO5cN/versions/mWTXC1ZX/lootr-forge-1.20-0.7.35.94.jar",
+    "modId": "lootr"
+   },
+   {
+    "ruta": "lostcities-1.20-7.5.9.jar",
+    "sha256": "1a90681e73d2760868610305be4e42912c4bdb050dc96f5e1fc45a7cf4e10f01",
+    "bytes": 1446453,
+    "url": "https://cdn.modrinth.com/data/8VDCUS3b/versions/lac80dve/lostcities-1.20-7.5.9.jar",
+    "modId": "lostcities"
+   },
+   {
+    "ruta": "memoryleakfix-forge-1.17+-1.1.5.jar",
+    "sha256": "925c3db4e1d085a43c4d2beaa4eec18367c22abc90c2ce8594b8a129fd3f28dd",
+    "bytes": 227925,
+    "url": "https://cdn.modrinth.com/data/NRjRiSSD/versions/3w0IxNtk/memoryleakfix-forge-1.17%2B-1.1.5.jar",
+    "modId": "memoryleakfix"
+   },
+   {
+    "ruta": "mezz_config-1.20.1-forge-0.7.1.jar",
+    "sha256": "e7321d592293a09461f3a7dbc19d46f790c7ada63931e6f986cede87dbcbea1c",
+    "bytes": 387068,
+    "url": "https://cdn.modrinth.com/data/7tEfOcA7/versions/wcPo3ErK/mezz_config-1.20.1-forge-0.7.1.jar",
+    "modId": "mezz_config"
+   },
+   {
+    "ruta": "modernfix-forge-5.28.9+mc1.20.1.jar",
+    "sha256": "2f328aac0c3f1610cb09ee1d995d20b744b0fecf2b213502bb64a179ba7bb23a",
+    "bytes": 1045690,
+    "url": "https://cdn.modrinth.com/data/nmDcB62a/versions/bN1zN6sT/modernfix-forge-5.28.9%2Bmc1.20.1.jar",
+    "modId": "modernfix"
+   },
+   {
+    "ruta": "noisium-forge-2.3.0+mc1.20-1.20.1.jar",
+    "sha256": "b0b020250c81e8cce7776c3dc8f7085f269e2007570d5fbd492c4497ad60685c",
+    "bytes": 218152,
+    "url": "https://cdn.modrinth.com/data/KuNKN7d2/versions/gbYUKrDP/noisium-forge-2.3.0%2Bmc1.20-1.20.1.jar",
+    "modId": "noisium"
+   },
+   {
+    "ruta": "photon-forge-1.20.1-1.1.17.jar",
+    "sha256": "3bd09a759744e9e3b3e7315eaafa9dcd27945ef13331148e8b8169950560e5fb",
+    "bytes": 5078005,
+    "url": "https://cdn.modrinth.com/data/gzevkJbM/versions/a7chTVuf/photon-forge-1.20.1-1.1.17.jar",
+    "modId": "photon"
+   },
+   {
+    "ruta": "player-animation-lib-forge-1.0.2-rc1+1.20.jar",
+    "sha256": "90d9965cb9efdbda29fdc5610be3914cf7008bf5c392ff34f7ab25f96a852691",
+    "bytes": 181437,
+    "url": "https://cdn.modrinth.com/data/gedNE4y2/versions/xe2EVE6q/player-animation-lib-forge-1.0.2-rc1%2B1.20.jar",
+    "modId": "playeranimator"
+   },
+   {
+    "ruta": "relics-1.20.1-0.8.0.13.jar",
+    "sha256": "2731d3b81533564c5d206faf94e4e8afaf928d97b47b720e5d6aaa017333096f",
+    "bytes": 1521089,
+    "url": "https://cdn.modrinth.com/data/OCJRPujW/versions/C7tM1LJR/relics-1.20.1-0.8.0.13.jar",
+    "modId": "relics"
+   },
+   {
+    "ruta": "smoothboot(reloaded)-mc1.20.1-0.0.4.jar",
+    "sha256": "5a0d2682493ffa7b140a7b81f0d1e70c7536c97969397cf9e718e31391b5b9d5",
+    "bytes": 41044,
+    "url": "https://cdn.modrinth.com/data/z53V2L4P/versions/HkfL3iGO/smoothboot%28reloaded%29-mc1.20.1-0.0.4.jar",
+    "modId": "smoothboot"
+   },
+   {
+    "ruta": "sophisticatedbackpacks-1.20.1-3.26.22.2264.jar",
+    "sha256": "a0c6411fbc481b7e234727544b0f1fad820e8c35fc91d70e71b9891d8aedceda",
+    "bytes": 1240374,
+    "url": "https://cdn.modrinth.com/data/TyCTlI4b/versions/kHCIrzhV/sophisticatedbackpacks-1.20.1-3.26.22.2264.jar",
+    "modId": "sophisticatedbackpacks"
+   },
+   {
+    "ruta": "sophisticatedcore-1.20.1-1.5.42.2509.jar",
+    "sha256": "b8a22bdc557e529321911b7d2fa469327c2eddc4f0d370ee88faa038476078d1",
+    "bytes": 1786642,
+    "url": "https://cdn.modrinth.com/data/nmoqTijg/versions/XmhNqSlD/sophisticatedcore-1.20.1-1.5.42.2509.jar",
+    "modId": "sophisticatedcore"
+   },
+   {
+    "ruta": "uniqueaccessories-1.3.3-forge-mc1.20.1.jar",
+    "sha256": "5e7db68e978cbafacf78bbaba9dbc058dab9417ff2da584d71d4220c2edfe0b1",
+    "bytes": 521352,
+    "url": "https://cdn.modrinth.com/data/vwBog0Jm/versions/Wf8SAJbI/uniqueaccessories-1.3.3-forge-mc1.20.1.jar",
+    "modId": "uniqueaccessories"
+   },
+   {
+    "ruta": "waystones-forge-1.20.1-14.1.21.jar",
+    "sha256": "fd6fe3c645328ea7be5bc6723d02c881e34650e0cbd4527ba59e42fa4cbe3c80",
+    "bytes": 536782,
+    "url": "https://cdn.modrinth.com/data/LOpKHB2A/versions/Y0IgdaoP/waystones-forge-1.20.1-14.1.21.jar",
+    "modId": "waystones"
+   }
+  ],
+  "mods_pc": [
+   {
+    "ruta": "AmbientSounds_FORGE_v6.3.11_mc1.20.1.jar",
+    "sha256": "63a4ea6ea11fa63982325306ae09268080c296633b6bfbf72dbd7c8514d4f114",
+    "bytes": 53432741,
+    "url": "https://cdn.modrinth.com/data/fM515JnW/versions/YOYpWGZg/AmbientSounds_FORGE_v6.3.11_mc1.20.1.jar",
+    "modId": "ambientsounds"
+   },
+   {
+    "ruta": "Chunky-1.3.146.jar",
+    "sha256": "996a3c9b53e6c0e0850fb9e78d3546d2c37a1b789ddaf529b17e4fe62ab23141",
+    "bytes": 341451,
+    "url": "https://cdn.modrinth.com/data/fALzjamp/versions/4FTDk9wv/Chunky-1.3.146.jar",
+    "modId": "chunky"
+   },
+   {
+    "ruta": "CreativeCore_FORGE_v2.12.42_mc1.20.1.jar",
+    "sha256": "8d90a490c590613f79e51066bd885e5d93f947ab12790740c9b7cbd4e49b2676",
+    "bytes": 1144767,
+    "url": "https://cdn.modrinth.com/data/OsZiaDHq/versions/HGkNDl47/CreativeCore_FORGE_v2.12.42_mc1.20.1.jar",
+    "modId": "creativecore"
+   },
+   {
+    "ruta": "DistantHorizons-3.3.3-1.20.1-fabric-forge.jar",
+    "sha256": "a537a71171d935540b56b7598d0de2c106f6f5026336c713d89a1d9ea0ea14e3",
+    "bytes": 27700542,
+    "url": "https://cdn.modrinth.com/data/uCdwusMi/versions/6UnEfsRQ/DistantHorizons-3.3.3-1.20.1-fabric-forge.jar",
+    "modId": "distanthorizons"
+   },
+   {
+    "ruta": "MouseTweaks-forge-mc1.20.1-2.25.1.jar",
+    "sha256": "6c27d16aa715ac6613a55fc463739e2c7b78279e4e4c4cede299e4a2d4a70f08",
+    "bytes": 76237,
+    "url": "https://cdn.modrinth.com/data/aC3cM3Vq/versions/7JVXOe3K/MouseTweaks-forge-mc1.20.1-2.25.1.jar",
+    "modId": "mousetweaks"
+   },
+   {
+    "ruta": "dynamiclights-v1.9-mc1.17-1.21.9-mod.jar",
+    "sha256": "f02d2bcb995ee5531555995d6625571bc7f3518fa3f5e45bba230d08cd89a608",
+    "bytes": 406570,
+    "url": "https://cdn.modrinth.com/data/7YjclEGc/versions/Yyh6uR59/dynamiclights-v1.9-mc1.17-1.21.9-mod.jar",
+    "modId": "dynamiclights"
+   },
+   {
+    "ruta": "entityculling-forge-1.12.2-mc1.20.1.jar",
+    "sha256": "d82f6350b6e4b5ac48d4054ad5a54469ab14f019040e9053f38c192b4b1adc9d",
+    "bytes": 1529393,
+    "url": "https://cdn.modrinth.com/data/NNAgCjsB/versions/emm9vBGn/entityculling-forge-1.12.2-mc1.20.1.jar",
+    "modId": "entityculling"
+   },
+   {
+    "ruta": "fallingleaves-1.20.1-2.1.2.jar",
+    "sha256": "6202d8241f01e21278fd5de644fd2e992824069f2cf0fc9dc6a74ab2218015b6",
+    "bytes": 124212,
+    "url": "https://cdn.modrinth.com/data/2JAUNCL4/versions/j5eND1ZA/fallingleaves-1.20.1-2.1.2.jar",
+    "modId": "fallingleaves"
+   },
+   {
+    "ruta": "oculus-mc1.20.1-1.8.0.jar",
+    "sha256": "0945df0cba0f62b3901dd80c3268e5311b770ece78c78037a45db12ac0425fef",
+    "bytes": 2851119,
+    "url": "https://cdn.modrinth.com/data/GchcoXML/versions/iQ1SwGc3/oculus-mc1.20.1-1.8.0.jar",
+    "modId": "oculus"
+   },
+   {
+    "ruta": "particlerain-4.0.4+1.20.1-forge.jar",
+    "sha256": "0bdac63ae9edcfadc95860057df434c243d113350e725fc554db65f2f364a2d5",
+    "bytes": 1261437,
+    "url": "https://cdn.modrinth.com/data/nrikgvxm/versions/tTSaCFRA/particlerain-4.0.4%2B1.20.1-forge.jar",
+    "modId": "particlerain"
+   },
+   {
+    "ruta": "rubidium-extra-0.5.4.4+mc1.20.1-build.131.jar",
+    "sha256": "32c28582040dfab4e167542bf319107296e9eff3cb17f4f576eba036f2d256da",
+    "bytes": 568608,
+    "url": "https://cdn.modrinth.com/data/oY2B1pjg/versions/F06DXCMX/rubidium-extra-0.5.4.4%2Bmc1.20.1-build.131.jar",
+    "modId": "embeddium_extra"
+   },
+   {
+    "ruta": "sound-physics-remastered-forge-1.20.1-1.5.1.jar",
+    "sha256": "1d7a0d4cdbdee61532dd23ddbc2833292e945d8ec2d20f3271af86b02b0fc108",
+    "bytes": 206984,
+    "url": "https://cdn.modrinth.com/data/qyVF9oeo/versions/x0sJ9PeR/sound-physics-remastered-forge-1.20.1-1.5.1.jar",
+    "modId": "sound_physics_remastered"
+   }
+  ],
+  "mods_celular": [
+   {
+    "ruta": "AI-Improvements-1.20-0.5.2.jar",
+    "sha256": "575a4a8e00f982c064d54bb3e73e5cda2d14414de054a471a3daf3f58bdf560a",
+    "bytes": 29553,
+    "url": "https://cdn.modrinth.com/data/DSVgwcji/versions/eJihmpNQ/AI-Improvements-1.20-0.5.2.jar",
+    "modId": "aiimprovements"
+   },
+   {
+    "ruta": "BadOptimizations-3.0.1-1.20.1.jar",
+    "sha256": "7df548380c3ee25108bb18b0d52354387ab1ec95808b85b3b478ed1c6d3279df",
+    "bytes": 444649,
+    "url": "https://cdn.modrinth.com/data/g96Z4WVZ/versions/o0bSalN4/BadOptimizations-3.0.1-1.20.1.jar",
+    "modId": "badoptimizations"
+   },
+   {
+    "ruta": "ImmediatelyFast-Forge-1.5.5+1.20.4.jar",
+    "sha256": "82db19cc65b5c11a444498fb4b8cbcb0393c043e794cb5bf368631a0af765035",
+    "bytes": 532063,
+    "url": "https://cdn.modrinth.com/data/5ZwdcRci/versions/rvsLEEZU/ImmediatelyFast-Forge-1.5.5%2B1.20.4.jar",
+    "modId": "immediatelyfast"
+   },
+   {
+    "ruta": "Ksyxis-1.4.6.jar",
+    "sha256": "e044b1b25227ceb49e3fa592543af602034a0a6a85b57edfeb41668f3bedf111",
+    "bytes": 23873,
+    "url": "https://cdn.modrinth.com/data/2ecVyZ49/versions/kzLBJQLn/Ksyxis-1.4.6.jar",
+    "modId": "ksyxis"
+   },
+   {
+    "ruta": "dynamic-fps-3.11.4+minecraft-1.20.0-forge.jar",
+    "sha256": "b0ecdf3a0619208441062ceeebce79256223ac4e341844a09a6859170d671920",
+    "bytes": 402345,
+    "url": "https://cdn.modrinth.com/data/LQ3K71Q1/versions/EjdIWWqG/dynamic-fps-3.11.4%2Bminecraft-1.20.0-forge.jar",
+    "modId": "dynamic_fps"
+   },
+   {
+    "ruta": "entityculling-forge-1.12.3-mc1.20.1.jar",
+    "sha256": "6e2e5bee12bca8295cfbe944dded983ce8f328125f28714b116c51ad309f428d",
+    "bytes": 1532642,
+    "url": "https://cdn.modrinth.com/data/NNAgCjsB/versions/cpYS7AdN/entityculling-forge-1.12.3-mc1.20.1.jar",
+    "modId": "entityculling"
+   },
+   {
+    "ruta": "starlight-1.1.2+forge.1cda73c.jar",
+    "sha256": "e90763c86d362c7cb427dbb70e89985c11a882fdd69ae7d04ac2e23a106eb500",
+    "bytes": 110583,
+    "url": "https://cdn.modrinth.com/data/iRfIGC1s/versions/cNa0vkNj/starlight-1.1.2%2Bforge.1cda73c.jar",
+    "modId": "starlight"
+   }
+  ],
+  "juego": [],
+  "juego_pc": [],
+  "juego_celular": []
+ },
+ "descargas": [
+  {
+   "ruta": "JujutsuLauncher.apk",
+   "sha256": "bfedfa06b2c645c4871a2aabdb0765d1b558204985a17aab500fb2cde44c9e08",
+   "bytes": 215965694,
+   "url": "https://github.com/ospinacardenascarlosrodolfo-commits/jjk-modpack/releases/download/archivos/descargas__JujutsuLauncher.apk"
+  }
+ ]
+}
