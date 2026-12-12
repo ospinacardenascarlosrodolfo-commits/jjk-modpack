@@ -1,8 +1,8 @@
 {
  "formato": 1,
- "version": "5cf4b65d7929",
+ "version": "8ee5e6853cc5",
  "nombre": "Jujutsu Kaisen: Cursed Fate",
- "generado": "2026-12-09T23:38:12+00:00",
+ "generado": "2026-12-12T17:52:50+00:00",
  "servidor": "lr-martial.tun.ply.gg",
  "grupos": {
   "mods": [
@@ -19,6 +19,13 @@
     "bytes": 20300,
     "url": "https://cdn.modrinth.com/data/Wnxd13zP/versions/nAHGB5ls/Clumps-forge-1.20.1-12.0.0.4.jar",
     "modId": "clumps"
+   },
+   {
+    "ruta": "CreativeCore_FORGE_v2.12.42_mc1.20.1.jar",
+    "sha256": "8d90a490c590613f79e51066bd885e5d93f947ab12790740c9b7cbd4e49b2676",
+    "bytes": 1144767,
+    "url": "https://cdn.modrinth.com/data/OsZiaDHq/versions/HGkNDl47/CreativeCore_FORGE_v2.12.42_mc1.20.1.jar",
+    "modId": "creativecore"
    },
    {
     "ruta": "EnigmaticLegacy-2.30.1.jar",
@@ -61,6 +68,13 @@
     "bytes": 282474,
     "url": "https://cdn.modrinth.com/data/tCkE8p2N/versions/6SkuAGoz/Placebo-1.20.1-8.6.3.jar",
     "modId": "placebo"
+   },
+   {
+    "ruta": "PlayerRevive_FORGE_v2.0.31_mc1.20.1.jar",
+    "sha256": "beeb560232c8ee691ea446d53194358902eed8ed38d198515906ac724bdde1fb",
+    "bytes": 5298162,
+    "url": "https://cdn.modrinth.com/data/ABIMzABM/versions/fUdn8MeF/PlayerRevive_FORGE_v2.0.31_mc1.20.1.jar",
+    "modId": "playerrevive"
    },
    {
     "ruta": "Terralith_1.20.x_v2.5.4.jar",
@@ -176,8 +190,8 @@
    },
    {
     "ruta": "jjkcfpatch-1.20.1-1.0.0.jar",
-    "sha256": "a2afe79e7e1d40f27527b6fa03eed85ae15208374319379018efc7ec370d4248",
-    "bytes": 31281180,
+    "sha256": "6940de49c39aea30680d51c4f49b4cd2125a89a9a3e1bb22bc22474389525955",
+    "bytes": 24266363,
     "url": "https://github.com/ospinacardenascarlosrodolfo-commits/jjk-modpack/releases/download/archivos/mods__jjkcfpatch-1.20.1-1.0.0.jar",
     "modId": "jjkcfpatch"
    },
@@ -490,9 +504,11 @@
   },
   {
    "ruta": "JujutsuLauncher.apk",
-   "sha256": "e137642dad5be153edb6175d02a1250e69859eb860e45a052ff9de3b9ceeb767",
-   "bytes": 215966610,
-   "url": "https://github.com/ospinacardenascarlosrodolfo-commits/jjk-modpack/releases/download/archivos/descargas__JujutsuLauncher.apk"
+   "sha256": "14b97149b1297d95ce86349fb54e135f00dd6a3c9f2231adebec23f9fb8c9a49",
+   "bytes": 215975410,
+   "url": "https://github.com/ospinacardenascarlosrodolfo-commits/jjk-modpack/releases/download/archivos/descargas__JujutsuLauncher.apk",
+   "versionCode": 200064,
+   "versionName": "2.9.2-jjk9"
   }
  ]
 }
