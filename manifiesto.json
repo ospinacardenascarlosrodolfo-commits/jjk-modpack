@@ -1,8 +1,8 @@
 {
  "formato": 1,
- "version": "5e6684a41544",
+ "version": "25a926ac6eb3",
  "nombre": "Jujutsu Kaisen: Cursed Fate",
- "generado": "2026-12-12T18:08:55+00:00",
+ "generado": "2026-12-12T20:38:38+00:00",
  "servidor": "lr-martial.tun.ply.gg",
  "grupos": {
   "mods": [
@@ -190,8 +190,8 @@
    },
    {
     "ruta": "jjkcfpatch-1.20.1-1.0.0.jar",
-    "sha256": "feb2c6ffeb68481899302fcedacff1ab700bfd0824dabf3f7a9bea4474ad14ac",
-    "bytes": 24271414,
+    "sha256": "07242f5bd25f7338615c834a8f81f80efc7775010182ec62788768c8d91c0b7d",
+    "bytes": 24310415,
     "url": "https://github.com/ospinacardenascarlosrodolfo-commits/jjk-modpack/releases/download/archivos/mods__jjkcfpatch-1.20.1-1.0.0.jar",
     "modId": "jjkcfpatch"
    },
